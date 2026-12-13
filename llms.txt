@@ -1,0 +1,8 @@
+# Mehvi ReadTime Online
+
+> A free online reading time calculator and word-count time guide to estimate how long text takes to read.
+
+## Core Pages
+- [Home](https://mehvireadtime.online/): Calculate estimated reading time for any text or word count.
+- [1000 Words Read Time](https://mehvireadtime.online/1000words.html): Guide and breakdown of reading time for 1,000 words.
+- [About Us](https://mehvireadtime.online/about-us.html): Information about Mehvi ReadTime Online and what it offers.
